@@ -1,13 +1,55 @@
-# DoctorMS – Lab 09
-## Setup
-1. Open DoctorMS.csproj in Visual Studio with .NET Framework 4.8 developer pack.
-2. Run database/schema.sql once on (localdb)\MSSQLLocalDB.
-3. Build and run the project.
-4. Seed logins: admin / 1234, rahim / 1234, karim / 1234.
-## Features
-- Parameterized login, SHA-256 password hashing, account status.
-- Registration with ErrorProvider, duplicate email and username checks.
-- Abstract User subclasses, Session, polymorphic dashboards.
-- Admin search, role filter, approve/suspend confirmation.
-- Parameterized SQL input test.
-Note: The security demonstration only runs parameterized queries; compare the unsafe example in the lab manual separately in a disposable environment.
+Doctor Management System
+
+Project Description
+
+Doctor Management System is a C# Windows Forms application developed for managing doctors, patients, appointments, and related information.
+
+Features
+
+- User Registration and Login
+- Admin Dashboard
+- Patient Dashboard
+- Doctor Management
+- Doctor Search and Filtering
+- Appointment Booking
+- Appointment Cancellation
+- Specialty Management
+- Sales Report
+- SQL Database Integration
+- Security Demo
+
+Technologies Used
+
+- C#
+- .NET Windows Forms
+- SQL Server
+- Visual Studio
+
+Database Setup
+
+1. Open SQL Server Management Studio.
+2. Connect to "(localdb)\MSSQLLocalDB".
+3. Open the SQL script from the Database folder.
+4. Execute the script to create the database.
+5. Run the application from Visual Studio.
+
+How to Run
+
+1. Open the solution in Visual Studio.
+2. Restore the required dependencies if needed.
+3. Build the solution.
+4. Run the application.
+
+Project Structure
+
+- DataForms
+- Models
+- Utils
+- Database
+- Docs
+- Diagrams
+
+Developer
+
+Project: Doctor Management System
+Course: Lab 09
